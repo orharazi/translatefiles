@@ -1,0 +1,378 @@
+# ==============================================
+# File Translation System - Git Ignore
+# ==============================================
+
+# ----------------------------------------------
+# Environment and Secrets
+# ----------------------------------------------
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets/
+
+# ----------------------------------------------
+# Python
+# ----------------------------------------------
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Flask/Django stuff
+instance/
+.webassets-cache
+db.sqlite3
+db.sqlite3-journal
+
+# Scrapy stuff
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# ----------------------------------------------
+# Node.js / Frontend
+# ----------------------------------------------
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+.vercel
+
+# Production
+build/
+dist/
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug
+*.log
+
+# Local env files
+.env*.local
+
+# Turbo
+.turbo
+
+# ----------------------------------------------
+# IDEs and Editors
+# ----------------------------------------------
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# ----------------------------------------------
+# Operating System
+# ----------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+# ----------------------------------------------
+# Docker
+# ----------------------------------------------
+.dockerignore
+docker-compose.override.yml
+
+# ----------------------------------------------
+# Databases
+# ----------------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-shm
+*.db-wal
+
+# ----------------------------------------------
+# Logs
+# ----------------------------------------------
+logs/
+*.log
+log/
+backend/logs/
+
+# ----------------------------------------------
+# User Generated Data (Files)
+# ----------------------------------------------
+**/user-generated-data/uploads/*
+**/user-generated-data/processed/*
+**/user-generated-data/temp/*
+backend/user-generated-data/
+
+# Keep directory structure but ignore content
+!**/user-generated-data/uploads/.gitkeep
+!**/user-generated-data/processed/.gitkeep
+!**/user-generated-data/temp/.gitkeep
+
+# Root data directory
+data/
+
+# ----------------------------------------------
+# Test Files and Fixtures
+# ----------------------------------------------
+# Keep test fixtures but ignore generated test files
+tests/output/*
+tests/temp/*
+!tests/fixtures/
+
+# ----------------------------------------------
+# Backup Files
+# ----------------------------------------------
+*.bak
+*.backup
+*.old
+*.orig
+*.tmp
+*~
+
+# ----------------------------------------------
+# Compressed Files (if not needed)
+# ----------------------------------------------
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ----------------------------------------------
+# AI Service Cache
+# ----------------------------------------------
+.cache/
+cache/
+*.cache
+
+# ----------------------------------------------
+# Monitoring and Analytics
+# ----------------------------------------------
+.sentryclirc
+
+# ----------------------------------------------
+# CI/CD
+# ----------------------------------------------
+.github/workflows/*.local
+
+# ----------------------------------------------
+# Documentation Build
+# ----------------------------------------------
+site/
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# ----------------------------------------------
+# Temporary Files
+# ----------------------------------------------
+tmp/
+temp/
+*.tmp
+*.temp
+
+# ----------------------------------------------
+# Audio/Video Files (if used for testing)
+# ----------------------------------------------
+# Uncomment if you don't want to track large media files
+# *.mp3
+# *.wav
+# *.m4a
+# *.mp4
+# *.avi
+
+# ----------------------------------------------
+# Document Files (if used for testing)
+# ----------------------------------------------
+# Uncomment if you don't want to track test documents
+# *.pptx
+# *.pdf
+# *.docx
+
+# ----------------------------------------------
+# Project Specific
+# ----------------------------------------------
+# Development database
+app.db
+
+# Celery beat schedule
+celerybeat-schedule.db
+
+# Redis dump
+dump.rdb
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Profiling
+*.prof
+
+# ----------------------------------------------
+# Keep These Files
+# ----------------------------------------------
+!.gitkeep
+!.env.example
+!README.md
+!claude.md
+!LICENSE
+
+# Large test files
+assets/*.pptx
+assets/*.pdf

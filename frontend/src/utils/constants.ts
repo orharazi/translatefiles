@@ -1,0 +1,107 @@
+import { Language } from '@/types';
+
+export const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
+export const WS_BASE_URL = process.env.NEXT_PUBLIC_WS_URL || 'http://localhost:8000';
+
+export const LANGUAGES: Language[] = [
+  { code: 'en', name: 'English', flag: '🇬🇧' },
+  { code: 'es', name: 'Spanish', flag: '🇪🇸' },
+  { code: 'fr', name: 'French', flag: '🇫🇷' },
+  { code: 'de', name: 'German', flag: '🇩🇪' },
+  { code: 'it', name: 'Italian', flag: '🇮🇹' },
+  { code: 'pt', name: 'Portuguese', flag: '🇵🇹' },
+  { code: 'ru', name: 'Russian', flag: '🇷🇺' },
+  { code: 'ja', name: 'Japanese', flag: '🇯🇵' },
+  { code: 'ko', name: 'Korean', flag: '🇰🇷' },
+  { code: 'zh', name: 'Chinese (Simplified)', flag: '🇨🇳' },
+  { code: 'zh-TW', name: 'Chinese (Traditional)', flag: '🇹🇼' },
+  { code: 'ar', name: 'Arabic', flag: '🇸🇦' },
+  { code: 'hi', name: 'Hindi', flag: '🇮🇳' },
+  { code: 'bn', name: 'Bengali', flag: '🇧🇩' },
+  { code: 'nl', name: 'Dutch', flag: '🇳🇱' },
+  { code: 'pl', name: 'Polish', flag: '🇵🇱' },
+  { code: 'tr', name: 'Turkish', flag: '🇹🇷' },
+  { code: 'vi', name: 'Vietnamese', flag: '🇻🇳' },
+  { code: 'th', name: 'Thai', flag: '🇹🇭' },
+  { code: 'id', name: 'Indonesian', flag: '🇮🇩' },
+  { code: 'ms', name: 'Malay', flag: '🇲🇾' },
+  { code: 'sv', name: 'Swedish', flag: '🇸🇪' },
+  { code: 'no', name: 'Norwegian', flag: '🇳🇴' },
+  { code: 'da', name: 'Danish', flag: '🇩🇰' },
+  { code: 'fi', name: 'Finnish', flag: '🇫🇮' },
+  { code: 'cs', name: 'Czech', flag: '🇨🇿' },
+  { code: 'sk', name: 'Slovak', flag: '🇸🇰' },
+  { code: 'hu', name: 'Hungarian', flag: '🇭🇺' },
+  { code: 'ro', name: 'Romanian', flag: '🇷🇴' },
+  { code: 'bg', name: 'Bulgarian', flag: '🇧🇬' },
+  { code: 'hr', name: 'Croatian', flag: '🇭🇷' },
+  { code: 'sr', name: 'Serbian', flag: '🇷🇸' },
+  { code: 'uk', name: 'Ukrainian', flag: '🇺🇦' },
+  { code: 'el', name: 'Greek', flag: '🇬🇷' },
+  { code: 'he', name: 'Hebrew', flag: '🇮🇱' },
+  { code: 'fa', name: 'Persian', flag: '🇮🇷' },
+  { code: 'ur', name: 'Urdu', flag: '🇵🇰' },
+  { code: 'sw', name: 'Swahili', flag: '🇰🇪' },
+  { code: 'ta', name: 'Tamil', flag: '🇱🇰' },
+  { code: 'te', name: 'Telugu', flag: '🇮🇳' },
+  { code: 'mr', name: 'Marathi', flag: '🇮🇳' },
+  { code: 'gu', name: 'Gujarati', flag: '🇮🇳' },
+  { code: 'kn', name: 'Kannada', flag: '🇮🇳' },
+  { code: 'ml', name: 'Malayalam', flag: '🇮🇳' },
+  { code: 'pa', name: 'Punjabi', flag: '🇮🇳' },
+  { code: 'af', name: 'Afrikaans', flag: '🇿🇦' },
+  { code: 'sq', name: 'Albanian', flag: '🇦🇱' },
+  { code: 'am', name: 'Amharic', flag: '🇪🇹' },
+  { code: 'hy', name: 'Armenian', flag: '🇦🇲' },
+  { code: 'az', name: 'Azerbaijani', flag: '🇦🇿' },
+  { code: 'eu', name: 'Basque', flag: '🇪🇸' },
+  { code: 'be', name: 'Belarusian', flag: '🇧🇾' },
+  { code: 'bs', name: 'Bosnian', flag: '🇧🇦' },
+  { code: 'ca', name: 'Catalan', flag: '🇪🇸' },
+  { code: 'et', name: 'Estonian', flag: '🇪🇪' },
+  { code: 'tl', name: 'Filipino', flag: '🇵🇭' },
+  { code: 'gl', name: 'Galician', flag: '🇪🇸' },
+  { code: 'ka', name: 'Georgian', flag: '🇬🇪' },
+  { code: 'is', name: 'Icelandic', flag: '🇮🇸' },
+  { code: 'lv', name: 'Latvian', flag: '🇱🇻' },
+  { code: 'lt', name: 'Lithuanian', flag: '🇱🇹' },
+  { code: 'mk', name: 'Macedonian', flag: '🇲🇰' },
+  { code: 'mt', name: 'Maltese', flag: '🇲🇹' },
+  { code: 'mn', name: 'Mongolian', flag: '🇲🇳' },
+  { code: 'sl', name: 'Slovenian', flag: '🇸🇮' },
+  // Additional Hunyuan-supported languages
+  { code: 'km', name: 'Khmer', flag: '🇰🇭' },
+  { code: 'my', name: 'Burmese', flag: '🇲🇲' },
+  { code: 'bo', name: 'Tibetan', flag: '🏔️' },
+  { code: 'kk', name: 'Kazakh', flag: '🇰🇿' },
+];
+
+export const SUPPORTED_FILE_TYPES = [
+  '.pptx',
+  '.pdf',
+  '.docx',
+  '.mp3',
+  '.wav',
+  '.m4a',
+];
+
+export const SUPPORTED_MIME_TYPES = [
+  'application/vnd.openxmlformats-officedocument.presentationml.presentation',
+  'application/pdf',
+  'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+  'audio/mpeg',
+  'audio/wav',
+  'audio/x-m4a',
+];
+
+export const MAX_FILE_SIZE_DOCUMENT = 100 * 1024 * 1024; // 100MB
+export const MAX_FILE_SIZE_AUDIO = 500 * 1024 * 1024; // 500MB
+
+export const FILE_TYPE_LABELS: Record<string, string> = {
+  '.pptx': 'PowerPoint Presentation',
+  '.pdf': 'PDF Document',
+  '.docx': 'Word Document',
+  '.mp3': 'MP3 Audio',
+  '.wav': 'WAV Audio',
+  '.m4a': 'M4A Audio',
+};
